@@ -1,0 +1,11 @@
+/* ==== 全体リセット ==== */
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+}
+
+/* ==== キャンバス ==== */
+canvas {
+  display: block;
+}
